@@ -20,7 +20,7 @@
 
 ---
 
-## 🎯 Contexte et objectifs
+##  Contexte et objectifs
 
 Projet « data analyst » de bout en bout réalisé avec **Power BI Desktop** sur deux sources hétérogènes : un classeur Excel (*Financial Sample*) et un fichier CSV transactionnel de près de **10 000 lignes** (*Superstore*). Aucun jeu de données n'était exploitable tel quel : le projet part donc d'un **audit qualité** avant toute visualisation.
 
@@ -36,7 +36,7 @@ Projet « data analyst » de bout en bout réalisé avec **Power BI Desktop** su
 
 ---
 
-## 👀 Aperçu du dashboard
+##  Aperçu du dashboard
 
 <table>
   <tr>
@@ -58,7 +58,7 @@ Projet « data analyst » de bout en bout réalisé avec **Power BI Desktop** su
 
 ---
 
-## ✨ Ce que ce projet démontre
+##  Ce que ce projet démontre
 
 | Compétence | Preuve dans le projet |
 |---|---|
@@ -73,7 +73,7 @@ Projet « data analyst » de bout en bout réalisé avec **Power BI Desktop** su
 
 ---
 
-## 🧭 Démarche
+##  Démarche
 
 ```mermaid
 flowchart LR
@@ -110,7 +110,7 @@ Dictionnaire complet : [`data/README.md`](data/README.md).
 
 ---
 
-## 🧹 Audit qualité & nettoyage
+##  Audit qualité & nettoyage
 
 > **Principe :** on choisit **Transformer les données** et non **Charger**. *Charger* importe les défauts tels quels ; *Transformer* permet de les corriger une fois, à la source, avant le modèle.
 
@@ -171,7 +171,7 @@ Dictionnaire complet : [`data/README.md`](data/README.md).
 
 ---
 
-## 🧮 Mesures DAX
+##  Mesures DAX
 
 ```dax
 -- Marge (Financial Sample)
@@ -232,7 +232,7 @@ Détails et captures : [`docs/dax-measures.md`](docs/dax-measures.md).
 
 ---
 
-## 🔍 Insights métier
+##  Insights métier
 
 > Chiffres recalculés avec `pandas` et concordants avec Power BI. Analyse complète : [`docs/insights.md`](docs/insights.md).
 
@@ -254,7 +254,7 @@ Détails et captures : [`docs/dax-measures.md`](docs/dax-measures.md).
 
 ---
 
-## 🐞 Problèmes rencontrés et résolus
+##  Problèmes rencontrés et résolus
 
 Les obstacles réels du projet, avec leur cause racine (journal complet de 12 cas : [`docs/lessons-learned.md`](docs/lessons-learned.md)).
 
@@ -270,7 +270,7 @@ Les obstacles réels du projet, avec leur cause racine (journal complet de 12 ca
 
 ---
 
-## 🚀 Prochaines étapes
+##  Prochaines étapes
 
 - [ ] **Relations entre tables** et modèle en étoile (table de dates, dimensions)
 - [ ] **`CALCULATE` avancé** : filtres multiples, `ALL`, `FILTER`
@@ -322,7 +322,7 @@ cd powerbi-sales-profitability-analysis
 2. **Ouvrir le rapport** : `report/Sales_Profitability_Dashboard.pbix` avec [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (Windows, gratuit).
 3. **Actualiser les données** : `Accueil → Transformer les données → Paramètres de la source de données`, puis pointer vers `data/raw/`.
 
-> 💡 Sur un poste en locale française, conservez les conversions `Using Locale → English (United States)` : elles sont indispensables pour lire correctement dates et décimales.
+>  Sur un poste en locale française, conservez les conversions `Using Locale → English (United States)` : elles sont indispensables pour lire correctement dates et décimales.
 
 ---
 
