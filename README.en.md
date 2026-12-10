@@ -22,7 +22,7 @@
 
 ---
 
-## 🎯 Context and goals
+##  Context and goals
 
 An end-to-end "data analyst" project built with **Power BI Desktop** on two heterogeneous sources: an Excel workbook (*Financial Sample*) and a transactional CSV of nearly **10,000 rows** (*Superstore*). Neither dataset was usable as-is, so the project starts with a **data-quality audit** before any visualization.
 
@@ -38,7 +38,7 @@ An end-to-end "data analyst" project built with **Power BI Desktop** on two hete
 
 ---
 
-## 👀 Dashboard preview
+##  Dashboard preview
 
 <table>
   <tr>
@@ -60,7 +60,7 @@ An end-to-end "data analyst" project built with **Power BI Desktop** on two hete
 
 ---
 
-## ✨ What this project demonstrates
+##  What this project demonstrates
 
 | Skill | Evidence |
 |---|---|
@@ -112,7 +112,7 @@ Full data dictionary: [`data/README.md`](data/README.md).
 
 ---
 
-## 🧹 Data-quality audit & cleaning
+##  Data-quality audit & cleaning
 
 > **Principle:** choose **Transform Data**, not **Load**. *Load* imports defects as-is; *Transform Data* fixes them once, at the source, before they reach the model.
 
@@ -256,7 +256,7 @@ Details and screenshots: [`docs/dax-measures.md`](docs/dax-measures.md).
 
 ---
 
-## 🐞 Issues encountered and solved
+##  Issues encountered and solved
 
 Real obstacles from this project with their root cause (full 12-case log: [`docs/lessons-learned.md`](docs/lessons-learned.md)).
 
@@ -272,7 +272,7 @@ Real obstacles from this project with their root cause (full 12-case log: [`docs
 
 ---
 
-## 🚀 Next steps
+##  Next steps
 
 - [ ] **Table relationships** and a star-schema model (date table, dimensions)
 - [ ] **Advanced `CALCULATE`**: multiple filters, `ALL`, `FILTER`
@@ -324,7 +324,7 @@ cd powerbi-sales-profitability-analysis
 2. **Open the report**: `report/Sales_Profitability_Dashboard.pbix` with [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (Windows, free).
 3. **Refresh the data**: `Home → Transform data → Data source settings`, then point to `data/raw/`.
 
-> 💡 On a machine with a French locale, keep the `Using Locale → English (United States)` conversions: they are essential to read dates and decimals correctly.
+>  On a machine with a French locale, keep the `Using Locale → English (United States)` conversions: they are essential to read dates and decimals correctly.
 
 ---
 
